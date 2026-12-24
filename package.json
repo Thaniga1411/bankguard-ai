@@ -1,0 +1,43 @@
+{
+  "name": "bankguard-ai",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "demo": "tsx src/cli/demo.ts"
+  },
+  "keywords": [
+    "banking",
+    "fraud-detection",
+    "aml",
+    "credit-risk",
+    "ai-agents",
+    "claude",
+    "anthropic",
+    "fintech"
+  ],
+  "author": "Thaniga1411",
+  "license": "MIT",
+  "description": "Production-grade agentic banking intelligence: fraud, AML, credit risk and customer agents orchestrated with Claude, with guardrails, human-in-the-loop and a tamper-evident audit trail.",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@fastify/rate-limit": "^11.3.1",
+    "dotenv": "^18.0.10",
+    "fastify": "^5.12.10",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}
